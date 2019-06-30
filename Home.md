@@ -4,5 +4,5 @@ Our team has the following groups of pages on our wiki:
 
 1. [Agile/Scrum Plan](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Agile-Scrum-Plan)
 2. [Page Templates](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Templates)
-3. Robot Interaction Patterns
+3. [Robot Interaction Patterns](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Robot-Interaction-Patterns)
 4. Robot Configurations
