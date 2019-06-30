@@ -10,7 +10,7 @@ This is the configuration of the 2019 Maja Mataric Create Robot.  This robot wil
   * Interaction: Place and Align Robot
     * 2.75" from right side with claw pointing to left
     * Running program will disable the servo so:
-       * The arm is as low as possible
+       * The arm is as low as possible, placed on the rest attached to lego robot
        * The pinchers are open as far as possible
   * Interaction: Check Connections
   * Interaction: Check Start Box Boundaries
@@ -19,5 +19,28 @@ This is the configuration of the 2019 Maja Mataric Create Robot.  This robot wil
 * State: Starting Robot
   * Interaction: Signal Start
   * Interaction: Run and Manage Timer
-* State: Performing Game Stage
-  * Interaction: Configured Interaction Name (Interaction Pattern Name)
+* State: Beginning Game
+  * Interaction: Servos Enabled and Positioned
+  * Interaction: Close Claw
+  * Interaction: Raise Arm to Vertical
+* State: Identify Burning Tower
+  * Interaction: Turn Toward Towers
+  * Interaction: Move Forward to Black and Silver Line
+  * Interaction: Reads Camera to Find Yellow and Red Near Each Other
+  * Interaction: Identifies Which Tower is Burning
+* State: Acquiring Water
+  * Interaction: Moves Back to Start Line
+  * Interaction: Rotates Counter Clockwise
+  * Interaction: Moves Zig-Zag to corner of starting box
+  * Interaction: Lower Claw
+  * Interaction: Grip Water with Claw
+  * Interaction: Raise Arm quickly to carry
+  * Interaction: Raise Arm slowly to vertical
+* State: Place Water on Tower
+  * Interaction: Reverses Zig-Zag back to center of starting box
+  * Interaction: Rotates clockwise to face towers
+  * Interaction: Moves Forward to Black and Silver Line
+  * Interaction: Rotates to Burning Tower
+  * Interaction: Moves Forward Slightly
+  * Interaction: Lower Claw
+  * Interaction: Releases Water From Claw 
