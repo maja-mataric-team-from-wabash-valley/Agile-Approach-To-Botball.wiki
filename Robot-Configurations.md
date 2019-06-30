@@ -1,0 +1,1 @@
+The Robot Configurations branch of the team's wiki is a collection of pages that describe the details of each robot the team has developed.  These details refer to the Robot Interaction Patterns.
