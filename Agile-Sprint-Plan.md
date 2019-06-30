@@ -31,7 +31,7 @@ The Target System role is the item being developed.  This role is allocated to u
 The Target System Environment is the game board as specified by KIPR.
 
 # Process Description
-Using the Systematica Metamodel, the States, Interactions, Systems, and Requirements of the team's agile process are described on separate wiki pages for each major State groupings shown above.
+Using the [Systematica Metamodel](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/blob/master/Systematica%20Glossary%20P3125%202.7.2.pdf), the States, Interactions, Systems, and Requirements of the team's agile process are described on separate wiki pages for each major State groupings shown above.
   * Start of Year
   * Weekly Work
   * End-of-Week Review 
