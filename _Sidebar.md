@@ -6,7 +6,7 @@
   * Prepping for Competition
   * Competition
   * End of Year
-* Templates
+* [Templates](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Templates)
   * Interaction Pattern Template
   * Robot Configuration Template
 * Robot Interaction Patterns
