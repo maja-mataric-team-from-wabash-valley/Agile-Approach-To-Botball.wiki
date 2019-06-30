@@ -32,3 +32,9 @@ The Target System Environment is the game board as specified by KIPR.
 
 # Process Description
 Using the Systematica Metamodel, the States, Interactions, Systems, and Requirements of the team's agile process are described on separate wiki pages for each major State groupings shown above.
+  * Start of Year
+  * Weekly Work
+  * End-of-Week Review 
+  * Prepping for Competition
+  * Competition
+  * End of Year
