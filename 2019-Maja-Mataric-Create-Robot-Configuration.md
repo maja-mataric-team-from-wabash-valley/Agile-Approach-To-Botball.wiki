@@ -22,7 +22,7 @@ This is the configuration of the 2019 Maja Mataric Create Robot.  This robot wil
 * State: Beginning Game
   * Interaction: Servos Enabled and Positioned
   * Interaction: Close Claw
-  * Interaction: Raise Arm to Vertical
+  * Interaction: Raise Arm to Vertical [(Move Arm)](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
 * State: Identify Burning Tower
   * Interaction: Turn Toward Towers
   * Interaction: Move Forward to Black and Silver Line
@@ -32,15 +32,15 @@ This is the configuration of the 2019 Maja Mataric Create Robot.  This robot wil
   * Interaction: Moves Back to Start Line
   * Interaction: Rotates Counter Clockwise
   * Interaction: Moves Zig-Zag to corner of starting box
-  * Interaction: Lower Claw
+  * Interaction: Lower Claw [(Move Arm)](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
   * Interaction: Grip Water with Claw
-  * Interaction: Raise Arm quickly to carry
-  * Interaction: Raise Arm slowly to vertical
+  * Interaction: Raise Arm quickly to carry [(Move Arm)](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
+  * Interaction: Raise Arm slowly to vertical [(Move Arm)](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
 * State: Place Water on Tower
   * Interaction: Reverses Zig-Zag back to center of starting box
   * Interaction: Rotates clockwise to face towers
   * Interaction: Moves Forward to Black and Silver Line
   * Interaction: Rotates to Burning Tower
   * Interaction: Moves Forward Slightly
-  * Interaction: Lower Claw
+  * Interaction: Lower Claw [(Move Arm)](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
   * Interaction: Releases Water From Claw 
