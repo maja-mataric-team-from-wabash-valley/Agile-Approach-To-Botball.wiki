@@ -1,0 +1,1 @@
+The interaction moves an arm to a given position.
