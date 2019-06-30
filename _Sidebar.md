@@ -15,5 +15,5 @@
   * Grab Object
   * Drop Object
   * Move Arm
-* Robot Configurations
+* [Robot Configurations](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Robot-Configurations)
   * 2019 Create Robot
