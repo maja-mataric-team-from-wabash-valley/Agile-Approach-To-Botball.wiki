@@ -9,7 +9,7 @@
 * [Templates](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Templates)
   * Interaction Pattern Template
   * Robot Configuration Template
-* Robot Interaction Patterns
+* [Robot Interaction Patterns](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Robot-Interaction-Patterns)
   * Move Create Robot
   * Find Colored Image
   * Grab Object
