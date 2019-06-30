@@ -29,3 +29,6 @@ The Target System role is the item being developed.  This role is allocated to u
 
 ## Target System Environment
 The Target System Environment is the game board as specified by KIPR.
+
+# Process Description
+Using the Systematica Metamodel, the States, Interactions, Systems, and Requirements of the team's agile process are described on separate wiki pages for each major State groupings shown above.
