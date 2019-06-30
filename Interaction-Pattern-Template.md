@@ -1,8 +1,10 @@
 Description of Interaction
 
-# Role Name
+# Roles and Their Requirements
+
+## Role Name
 Description of Role
 
-## Requirement
+### Requirement
 Describe Expected Behavior
 > Failure
