@@ -8,6 +8,10 @@ This is the configuration of the 2019 Maja Mataric Create Robot.  This robot wil
   * Interaction: Check Servos and Motors
 * State: Staging Robot
   * Interaction: Place and Align Robot
+    * 2.75" from right side with claw pointing to left
+    * Running program will disable the servo so:
+       * The arm is as low as possible
+       * The pinchers are open as far as possible
   * Interaction: Check Connections
   * Interaction: Check Start Box Boundaries
   * Interaction: Check Game Board is Good
