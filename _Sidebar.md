@@ -7,7 +7,7 @@
   * Competition
   * End of Year
 * [Templates](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Templates)
-  * Agile Plan State Template
+  * [Agile Plan State Template](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Agile-Plan-State-Template)
   * Interaction Pattern Template
   * Robot Configuration Template
 * [Robot Interaction Patterns](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Robot-Interaction-Patterns)
