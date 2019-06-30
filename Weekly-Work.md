@@ -1,0 +1,1 @@
+The Weekly Work state is a short period of work called a sprint that recurs every week until the robot is ready for competition.  This is a configuration of the ASELCM pattern's Performing a Sprint state.
