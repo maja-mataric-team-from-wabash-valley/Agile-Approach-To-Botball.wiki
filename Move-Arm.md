@@ -2,7 +2,43 @@ The interaction moves an arm to a given position.
 
 # Roles and Their Requirements
 
-## Role: Role Name
+## Role: Servo
+Description of Role
+
+### Requirement: Short Requirement Name
+Describe Expected Behavior
+> Failure: Describe how the requirement can fail and what may cause it.
+
+> Failure: Describe how the requirement can fail and what may cause it.
+
+## Role: Wallaby
+Description of Role
+
+### Requirement: Short Requirement Name
+Describe Expected Behavior
+> Failure: Describe how the requirement can fail and what may cause it.
+
+> Failure: Describe how the requirement can fail and what may cause it.
+
+## Role: Arm
+Description of Role
+
+### Requirement: Short Requirement Name
+Describe Expected Behavior
+> Failure: Describe how the requirement can fail and what may cause it.
+
+> Failure: Describe how the requirement can fail and what may cause it.
+
+## Role: Load on Arm
+Description of Role
+
+### Requirement: Short Requirement Name
+Describe Expected Behavior
+> Failure: Describe how the requirement can fail and what may cause it.
+
+> Failure: Describe how the requirement can fail and what may cause it.
+
+## Role: Robot Structure
 Description of Role
 
 ### Requirement: Short Requirement Name
