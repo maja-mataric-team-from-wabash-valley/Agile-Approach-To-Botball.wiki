@@ -1,5 +1,5 @@
 * [Home](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki)
-* Agile/Scrum Plan
+* [Agile/Scrum Plan](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Agile-Scrum-Plan)
   * Start of Year
   * Weekly Work
   * End-of-Week Review 
