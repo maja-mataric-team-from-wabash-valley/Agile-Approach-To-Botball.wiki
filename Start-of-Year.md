@@ -7,4 +7,4 @@ The interaction where the team receives and the Botball game description and cre
 KIPR provides the description and rules of the new year's Botball game along with the parts to build the robot and game board.
 
 ### Role: Product Owner (Maja Mataric Team)
-The team 
+The team reads the game description and rules and identifies the initial strategy on how to achieve victory!  A list of tasks to perform to implement that strategy is created and managed in a GitHub project set up for each robot for each team.
