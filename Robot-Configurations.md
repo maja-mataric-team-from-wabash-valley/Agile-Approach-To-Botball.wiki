@@ -7,5 +7,5 @@ The Robot Configurations branch of the team's wiki is a collection of pages that
   * Lego Robot
 
 ## Maja Mataric
-  * Create Robot
+  * [Create Robot](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/2019-Maja-Mataric-Create-Robot-Configuration)
   * Lego Robot
