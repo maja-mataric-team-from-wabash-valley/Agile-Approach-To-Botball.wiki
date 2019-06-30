@@ -1,11 +1,6 @@
 * [Home](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki)
 * [Agile/Scrum Plan](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Agile-Scrum-Plan)
-  * Start of Year
-  * Weekly Work
-  * End-of-Week Review 
-  * Prepping for Competition
-  * Competition
-  * End of Year
+
 * [Templates](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Templates)
   * [Agile Plan State Template](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Agile-Plan-State-Template)
   * [Interaction Pattern Template](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Interaction-Pattern-Template)
