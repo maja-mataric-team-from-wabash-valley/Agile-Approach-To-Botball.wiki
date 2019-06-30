@@ -1,4 +1,4 @@
-The Maja Mataric Team from the Wabash Valley uses an agile approach to manage the team's work.  This means it manages a backlog of issues that are identified, assigned, worked on, and re-evaluated weekly cycles.  The team has configured the International Council on Systems Engineering's (INCOSE) Agile Systems Engineering Life Cycle Management (ASELCM) pattern to fit its needs.
+The Maja Mataric Team from the Wabash Valley uses an agile approach to manage the team's work.  This means it manages a backlog of issues that are identified, assigned, worked on, and re-evaluated weekly cycles.  The team has configured the International Council on Systems Engineering's (INCOSE) Agile Systems Engineering Life Cycle Management (ASELCM) pattern to fit its needs.  Since the team only participates in one or two competitions a year, we have chosen not to include the larger release cycles in our plan.
 
 ![](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/blob/master/configured%20sprint.gif)
 
@@ -28,4 +28,4 @@ This role includes all the tools used by the Development Team to develop the rob
 The Target System role is the item being developed.  This role is allocated to usually a Create (iRobot) robot and a smaller robot built from Legos.
 
 ## Target System Environment
-The Target System Environment is the game board as specified by KIPR.  
+The Target System Environment is the game board as specified by KIPR.
