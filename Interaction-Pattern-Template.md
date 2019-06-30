@@ -2,9 +2,10 @@ Description of Interaction
 
 # Roles and Their Requirements
 
-## Role Name
+## Role: Role Name
 Description of Role
 
-### Requirement
+### Requirement: Short Requirement Name
 Describe Expected Behavior
-> Failure
+> Failure: Describe how the requirement can fail and what may cause it.
+> Failure: Describe how the requirement can fail and what may cause it.
