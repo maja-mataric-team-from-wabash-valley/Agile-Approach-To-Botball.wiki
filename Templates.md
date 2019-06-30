@@ -1,0 +1,1 @@
+The templates branch of this wiki provides wiki page templates to be copied and edited in other parts of the wiki.
