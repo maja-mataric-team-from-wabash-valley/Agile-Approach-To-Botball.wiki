@@ -1,5 +1,7 @@
 Summary of robot is assigned to do.
 
+Picture of robot
+
 * State: Preparing to Stage Robot
   * Interaction: Switch Batteries
   * Interaction: Check Press A is Off
