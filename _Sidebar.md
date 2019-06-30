@@ -1,10 +1,11 @@
 * Home
 * Agile/Scrum Plan
-  * Planning a Project (Start of Year)
-  * Performing a Sprint (Weekly Work)
-  * Conducting Sprint Product Review (End-of-Week Analysis) 
-  * Performing Product Release (Prepping for Competition)
-  * Subsequent Life Cycle of Product Release (Competition)
+  * Start of Year
+  * Weekly Work
+  * End-of-Week Review 
+  * Prepping for Competition
+  * Competition
+  * End of Year
 * Templates
   * Interaction Pattern Template
   * Robot Configuration Template
