@@ -1,0 +1,1 @@
+The Start of Year state of the team's agile process is when the team receives and first analyzes the new year's Botball game description.
