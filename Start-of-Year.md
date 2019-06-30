@@ -1,4 +1,4 @@
-The Start of Year state of the team's agile process is when the team receives and first analyzes the new year's Botball game description.
+The Start of Year state of the team's agile process is when the team receives and first analyzes the new year's Botball game description.  This is a configuration of the ASELCM Planning Project state.
 
 ## Interaction: Initiate Product Backlog
 The interaction where the team receives and the Botball game description and creates an initial strategy.
