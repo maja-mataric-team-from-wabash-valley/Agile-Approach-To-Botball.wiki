@@ -21,4 +21,4 @@ The Robot Interaction Patterns branch of the team's wiki is a collection of page
   * Find Colored Image
   * Grab Object
   * Drop Object
-  * Move Arm
+  * [Move Arm](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
