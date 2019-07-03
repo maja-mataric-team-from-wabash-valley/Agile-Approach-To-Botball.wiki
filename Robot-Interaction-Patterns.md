@@ -6,7 +6,7 @@ The Robot Interaction Patterns branch of the team's wiki is a collection of page
 # Lego Robot Specific Interactions
   * Move Lego Robot
 # General Game Interactions
-  * [Move Arm](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm 
+  * [Move Arm](https://github.com/maja-mataric-team-from-wabash-valley/Agile-Approach-To-Botball/wiki/Move-Arm)
   * Find Colored Image
   * Grab Object
   * Drop Object
