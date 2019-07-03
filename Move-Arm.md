@@ -3,7 +3,7 @@ The interaction moves an arm to a given position.
 # Roles and Their Requirements
 
 ## Role: Servo
-The servo moves the loaded arm to a requested position.
+The servo moves the loaded arm to a requested position at a requested speed.
 
 ### Requirement: Move Arm to Desired Position
 > Failure: No Movement
@@ -17,11 +17,13 @@ The servo moves the loaded arm to a requested position.
 ### Requirement: Move a heavy load
 > Failure: Can't lift load
 * Move arm faster until momentum is gained; then move slower
-## Role: Wallaby
-Description of Role
+* Shorten arm
+* Lighten load
 
-### Requirement: Short Requirement Name
-Describe Expected Behavior
+## Role: Wallaby
+The Wallaby commands the servo to move the loaded arm to a requested position at a requested speed.
+
+### Requirement: Request New Arm Position using a Desired Speed
 > Failure: Describe how the requirement can fail and what may cause it.
 
 > Failure: Describe how the requirement can fail and what may cause it.
@@ -30,7 +32,6 @@ Describe Expected Behavior
 Description of Role
 
 ### Requirement: Short Requirement Name
-Describe Expected Behavior
 > Failure: Describe how the requirement can fail and what may cause it.
 
 > Failure: Describe how the requirement can fail and what may cause it.
@@ -39,7 +40,6 @@ Describe Expected Behavior
 Description of Role
 
 ### Requirement: Short Requirement Name
-Describe Expected Behavior
 > Failure: Describe how the requirement can fail and what may cause it.
 
 > Failure: Describe how the requirement can fail and what may cause it.
