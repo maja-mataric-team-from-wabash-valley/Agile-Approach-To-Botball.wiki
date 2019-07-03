@@ -3,13 +3,16 @@ The interaction moves an arm to a given position.
 # Roles and Their Requirements
 
 ## Role: Servo
-Description of Role
+The servo moves the loaded arm to a requested position.
 
-### Requirement: Short Requirement Name
-Describe Expected Behavior
-> Failure: Describe how the requirement can fail and what may cause it.
+### Requirement: Move Arm to Desired Position
+> Failure: No Movement
+* Not plugged into Wallaby
+* Not plugged into correct port on Wallaby.
 
-> Failure: Describe how the requirement can fail and what may cause it.
+> Failure: Arm does not stop at desired position
+* Wallaby battery is low
+* Combination of load being too heavy and requested speed is too fast 
 
 ## Role: Wallaby
 Description of Role
