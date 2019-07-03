@@ -12,8 +12,11 @@ The servo moves the loaded arm to a requested position.
 
 > Failure: Arm does not stop at desired position
 * Wallaby battery is low
-* Combination of load being too heavy and requested speed is too fast 
+* Requested speed is too fast for heavy load
 
+### Requirement: Move a heavy load
+> Failure: Can't lift load
+* Move arm faster until momentum is gained; then move slower
 ## Role: Wallaby
 Description of Role
 
