@@ -25,24 +25,21 @@ The Wallaby commands the servo to move the loaded arm to a requested position at
 
 ### Requirement: Request New Arm Position using a Desired Speed
 > Failure: Describe how the requirement can fail and what may cause it.
-
-> Failure: Describe how the requirement can fail and what may cause it.
+* Failure Fix
 
 ## Role: Arm
 Description of Role
 
 ### Requirement: Short Requirement Name
 > Failure: Describe how the requirement can fail and what may cause it.
-
-> Failure: Describe how the requirement can fail and what may cause it.
+* Failure Fix
 
 ## Role: Load on Arm
 Description of Role
 
 ### Requirement: Short Requirement Name
 > Failure: Describe how the requirement can fail and what may cause it.
-
-> Failure: Describe how the requirement can fail and what may cause it.
+* Failure Fix
 
 ## Role: Robot Structure
 Description of Role
@@ -50,8 +47,7 @@ Description of Role
 ### Requirement: Short Requirement Name
 Describe Expected Behavior
 > Failure: Describe how the requirement can fail and what may cause it.
-
-> Failure: Describe how the requirement can fail and what may cause it.
+* Failure Fix
 
 # Previous Implementation Examples
 ## Mechanical Component Type
